@@ -1,0 +1,265 @@
+/* --- ESTILOS GERAIS E RESET --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --cor-primaria: #0A2240; /* Azul escuro corporativo */
+    --cor-secundaria: #007BFF; /* Azul de destaque */
+    --cor-fundo: #f4f7fa;
+    --cor-container: #FFFFFF;
+    --cor-texto: #333333;
+    --cor-borda: #dee2e6;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* --- TELA DE LOGIN --- */
+.classedeloguin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, var(--cor-primaria), #1e4579);
+}
+
+.login-container {
+    background: var(--cor-container);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: var(--cor-primaria);
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.grupodeformulario {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.grupodeformulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.grupodeformulario input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* --- CABEÇALHO E ESTRUTURA PRINCIPAL --- */
+.header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.header .informacaousuario a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    opacity: 0.9;
+    transition: opacity 0.2s;
+}
+.header .informacaousuario a:hover {
+    opacity: 1;
+}
+
+.main-container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulopagina {
+    font-size: 2.2rem;
+    color: var(--cor-primaria);
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--cor-secundaria);
+    padding-bottom: 10px;
+}
+
+
+/* --- TELA INICIAL: GRID DE MANUAIS --- */
+.grademanual {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.manualcartao {
+    background: var(--cor-container);
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.manualcartao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.manualcartao h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.manualcartao p {
+    flex-grow: 1;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.manualcartao a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-weight: 700;
+    align-self: flex-start;
+}
+.manualcartao a:hover {
+    text-decoration: underline;
+}
+
+/* --- BOTÃO DE ADICIONAR (FAB) --- */
+.fab {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.fab:hover {
+    background-color: #0056b3;
+    transform: scale(1.1) rotate(90deg);
+}
+
+/* --- TELA DE MANUAL ABERTO --- */
+.manual-content {
+    background: var(--cor-container);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+.manual-content h2 {
+    font-size: 1.8rem;
+    color: var(--cor-primaria);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.manual-content p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+.acaomanual {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cor-borda);
+    display: flex;
+    gap: 15px;
+}
+.btn-secondary {
+    background-color: #6c757d;
+}
+.btn-danger {
+    background-color: #dc3545;
+}
+.btn-secondary:hover { background-color: #5a6268; }
+.btn-danger:hover { background-color: #c82333; }
+
+
+/* --- TELA DE CADASTRO --- */
+.cadastro-form {
+    background: var(--cor-container);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.cadastro-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font-size: 1rem;
+    min-height: 200px;
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-form {
+    width: auto;
+    padding: 12px 25px;
+}

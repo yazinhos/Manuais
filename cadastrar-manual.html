@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Manual - Sistema de Manuais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Manual Corp</div>
+        <div class="informacaousuario">
+            <span>Bem-vindo, <strong>Admin</strong>!</span>
+            <a href="login.html">Sair</a>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <h1 class="titulopagina">Adicionar Novo Manual</h1>
+
+        <form class="cadastro-form" action="index.html">
+            <div class="grupodeformulario">
+                <label for="titulo">Título do Manual</label>
+                <input type="text" id="titulo" name="titulo" required placeholder="Ex: Procedimento para Reembolso">
+            </div>
+            
+            <div class="grupodeformulario">
+                <label for="descricao">Descrição Curta</label>
+                <input type="text" id="descricao" name="descricao" required placeholder="Uma breve descrição que aparecerá no card inicial">
+            </div>
+
+            <div class="grupodeformulario">
+                <label for="conteudo">Conteúdo Completo do Manual</label>
+                <textarea id="conteudo" name="conteudo" required placeholder="Escreva aqui todo o conteúdo do manual, com detalhes, passos, etc."></textarea>
+            </div>
+            
+            <div class="form-actions">
+                <a href="index.html" class="btn btn-form btn-secondary">Cancelar</a>
+                <button type="submit" class="btn btn-form">Salvar Manual</button>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>
